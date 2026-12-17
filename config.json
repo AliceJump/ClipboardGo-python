@@ -1,0 +1,17 @@
+[
+    [
+        "notepad",
+        "*.txt",
+        "{text}"
+    ],
+    [
+        "C:\\Program Files\\Microsoft Office\\root\\Office16\\OUTLOOK.EXE",
+        "([a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\\.[a-zA-Z0-9-.]+)",
+        "/c ipm.note /m {text}"
+    ],
+    [
+        "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "((?:https?://)?[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}(?:/[^\\s]*)?)",
+        "{text}"
+    ]
+]
